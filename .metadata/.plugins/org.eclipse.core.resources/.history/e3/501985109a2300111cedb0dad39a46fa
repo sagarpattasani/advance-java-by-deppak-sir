@@ -1,0 +1,14 @@
+package in.sp.enties;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+
+@Entity
+@Table
+public class User {
+	private long id;
+	private String email;
+	private String name;
+	
+
+}

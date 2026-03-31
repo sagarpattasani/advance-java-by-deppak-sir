@@ -1,0 +1,5 @@
+package in.sp.enties;
+
+public class User {
+
+}

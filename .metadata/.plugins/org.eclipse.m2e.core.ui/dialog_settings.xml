@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\sagar\OneDrive\Desktop\deeppaksirjavaspringBoot\ MvcDesginPartten\src\main\webapp\profile.jsp"/>
+			<item value="C:\Users\sagar\OneDrive\Desktop\deeppaksirjavaspringBoot\ MvcDesginPartten"/>
+			<item value="C:\Users\sagar\OneDrive\Desktop\deeppaksirjavaspringBoot\SpringJdbcCrud\src\main\java\in\sp\main\App.java"/>
+			<item value="C:\Users\sagar\OneDrive\Desktop\deeppaksirjavaspringBoot\MavenFirstProject"/>
+			<item value="C:\Users\sagar\OneDrive\Desktop\deeppaksirjavaspringBoot\SpringBoot13xmlfileAutowire\src\in\sp\resources\applicationContextFile.xml"/>
+			<item value="C:\Users\sagar\OneDrive\Desktop\deeppaksirjavaspringBoot\SpringBoot12Autowiring4\src\in\sp\resources\SpringConfigureFile.java"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="internal"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="in.sp.main"/>
+		</list>
+		<list key="groupId">
+			<item value="in.crx"/>
+		</list>
+		<list key="artifactId">
+			<item value="HibernateCurdOperation"/>
+			<item value="SpringWenMvc"/>
+			<item value="SpringWebMvc99"/>
+			<item value="SpringWebMvc"/>
+			<item value="SpringWebMvc1"/>
+			<item value="Mavenwebapp"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="1.0"/>
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>

@@ -1,0 +1,16 @@
+package in.sp.bean;
+
+import java.util.List;
+
+public class Subject {
+private	List<String> sujects;
+
+	public List<String> getSujects() {
+		return sujects;
+	}
+
+	public void setSujects(List<String> sujects) {
+		this.sujects = sujects;
+	}
+
+}

@@ -1,0 +1,76 @@
+package in.sp.main;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+import org.springframework.jdbc.core.JdbcTemplate;
+
+import in.sp.resources.SpringConfigFile;
+
+public class App 
+{
+    public static void main( String[] args )
+    {
+        ApplicationContext context = new AnnotationConfigApplicationContext(SpringConfigFile.class);
+        
+        JdbcTemplate jdbctemplate = context.getBean(JdbcTemplate.class);
+        
+        // insert the data 
+//       int std_roll=122;
+//        String std_name="sagar";
+//        float std_marks=90.3f;
+//      
+//       String insert_sql_quuery="INSERT INTO student VALUES(?,?,?)";
+//    		  
+//    		  int count = jdbctemplate.update(insert_sql_quuery,std_roll,std_name,std_marks);
+//    		  if(count>0) {
+//    			  System.out.println("sucessfully  executed sql data");
+//    			  
+//    		  }
+//    		  else {
+//    			  System.out.println(" not sucessfully  executed sql data");
+//  }
+//   
+        
+        
+        
+        
+        
+        
+        // update the data 
+       
+//        int std_roll=123;
+//        String std_name="alok";
+//        float std_marks=99.9f;
+//      
+//       String insert_sql_quuery="INSERT INTO student VALUES(?,?,?)";
+//    		  
+//    		  int count = jdbctemplate.update(insert_sql_quuery,std_roll,std_name,std_marks);
+//    		  if(count>0) {
+//    			  System.out.println("sucessfully  executed sql data");
+//    			  
+//    		  }
+//    		  else {
+//    			  System.out.println(" not sucessfully  executed sql data");
+//  }
+//       
+        
+        
+        
+        int std_roll=123;
+      ;
+      
+       String delete_sql_quuery="DELETE FROM student WHERE std_roll=?";
+    		  
+    		  int count = jdbctemplate.update(delete_sql_quuery,std_roll);
+    		  if(count>0) {
+    			  System.out.println("sucessfully  delete sql data");
+    			  
+    		  }
+    		  else {
+    			  System.out.println("not sucessfully  deleted sql data");
+  }
+     
+    
+    
+    }
+}
